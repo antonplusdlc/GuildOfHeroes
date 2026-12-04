@@ -10,4 +10,10 @@ public class Book {
         Genre = genre;
         ReleaseYear = year;
     }
+
+    public void setReleaseYear(int year) {
+        if (year < 1900)
+            return;
+        ReleaseYear = year;
+    }
 }
